@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "4ca63f41-1cf4-4410-9050-538871c4bce5"
+      }
+    },
+    "android": {
+      "package": "com.opj123.workspace"
+    }
+  }
+}
